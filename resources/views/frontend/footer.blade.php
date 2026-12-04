@@ -334,34 +334,6 @@
        </div>
    </footer>
 
-   <!-- Copyright -->
-
-   <div class="copyright">
-       <div class="container" style="text-align: center;">
-
-           <div class="textwidget">
-               <span>
-                   @if ($site_settings_main['footer_address'] != '')
-                       <i class="fa fa-map-marker"
-                           aria-hidden="true"></i>&nbsp{{ $site_settings_main['footer_address'] }}
-                   @endif
-                   @if ($site_settings_main['footer_email'] != '')
-                       <i class="fa fa-envelope"
-                           aria-hidden="true"></i>&nbsp{{ $site_settings_main['footer_email'] }}
-                   @endif
-                   &nbsp
-                   <!--   @if ($site_settings_main['footer_phone_no'] != '')
-<i class="fa fa-phone" aria-hidden="true"></i>&nbsp{{ $site_settings_main['footer_phone_no'] }}
-@endif -->
-               </span>
-               <p><a href="{{ route('main') }}">Total Travel Solutions</a>{{ $site_settings_main['footer_copyright'] }} <span
-                       class=""> {{ $site_settings_main['footer_company_reg_no'] }}</span>
-               </p>
-           </div>
-
-       </div>
-   </div>
-
    </div>
    <style>
        .rChev,

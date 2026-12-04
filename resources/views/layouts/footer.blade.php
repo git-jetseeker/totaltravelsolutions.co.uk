@@ -181,15 +181,6 @@
                 </a>
             </div>
         </div>
-
-        <div class="js-footer__bottom">
-            <p class="js-mb-0">
-                &copy; {{ date('Y') }} {{ $site_settings_main['footer_copyright'] ?: 'Total Travel Solutions. All rights reserved.' }}
-                @if (!empty($site_settings_main['footer_company_reg_no']))
-                    <span>{{ $site_settings_main['footer_company_reg_no'] }}</span>
-                @endif
-            </p>
-        </div>
     </div>
 </footer>
 

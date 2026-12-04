@@ -76,7 +76,6 @@
     <h1>Under Maintenance</h1>
     <p>We're currently performing some scheduled maintenance. We’ll be back online shortly. Thanks for your patience!</p>
     <div class="progress"><div class="bar"></div></div>
-    <footer>© 2025 JET SEEKER. All rights reserved.</footer>
   </div>
 </body>
 </html>

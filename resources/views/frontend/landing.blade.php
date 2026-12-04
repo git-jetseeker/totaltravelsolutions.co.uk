@@ -801,18 +801,6 @@ h1, h2, h3, h4, h5, h6,p,label,b,li,span,a,button{
 			</div>
 		</div>
 	</section>
-
-	<section class="text-white" style="border-top: 1px solid;background: #4c256ad6;">
-		
-		<div class="container">
-			<div class="row flex-display">
-				<div class="col-12 text-center">
-					<p class="text-light12" style="margin-top: 1rem;">&copy; JET SEEKER. All Rights Reserved. Registration No. {{$site_settings_main["footer_company_reg_no"]}}</p>
-				</div>
-			</div>
-			
-		</div>
-	</section>
 	<link rel="stylesheet" type="text/css" href="{{ asset('theme/styles/responsive.css') }}">
 
 
