@@ -24,7 +24,7 @@
 @php
     $settings = function_exists('site_settings') ? site_settings() : [];
     $supportEmail = $settings['footer_email'] ?? 'bookings@totaltravelsolutions.co.uk';
-    $supportPhone = $settings['footer_phone_no'] ?? '020 4511 4171';
+    $supportPhone = $settings['footer_phone_no'] ?? '020 3697 6404';
     $brandName = 'Total Travel Solutions';
     $logoSrc = asset('theme/images/logo-black.png') . '?v=20260915';
     $pdfName = 'Total_Travel_Solutions_Booking_' . ($booking->referenceNo ?? 'booking') . '.pdf';

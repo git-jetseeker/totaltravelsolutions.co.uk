@@ -218,7 +218,10 @@ if (! function_exists('normalize_site_settings')) {
             'services_page_lounges_sec2_descp' => '',
         ];
 
-        return array_merge($defaults, $settings);
+        $normalized = array_merge($defaults, $settings);
+        $normalized['footer_phone_no'] = '020 3697 6404';
+
+        return $normalized;
     }
 }
 

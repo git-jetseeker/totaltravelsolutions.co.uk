@@ -325,7 +325,7 @@
                        <p class="footer_title" style="font-weight: 500; text-transform: none;">Email: <a
                                href="mail:bookings@parkingzone.co.uk">bookings@parkingzone.co.uk</a></p>
                        <p class="footer_title" style="font-weight: 500; text-transform: none;">Phone: <a
-                               href="tel:+442045114174"> 020 4511 4171</a></p>
+                               href="tel:+442036976404"> 020 3697 6404</a></p>
 
                    </div>
                </div>
