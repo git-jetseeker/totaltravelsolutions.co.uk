@@ -18,6 +18,8 @@
     @if (isset($settings['site_header_analytics']))
         {!! $settings['site_header_analytics'] !!}
     @endif
+
+    @include('partials.tracking-head')
 </head>
 <body class="js-body js-booking-flow apb-booking-checkout">
     @if (isset($settings['site_body_analytics']))

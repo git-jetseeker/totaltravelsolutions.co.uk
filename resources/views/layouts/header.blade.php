@@ -129,6 +129,8 @@
     @if (isset($site_settings_main['site_header_analytics']))
         {!! $site_settings_main['site_header_analytics'] !!}
     @endif
+
+    @include('partials.tracking-head')
 </head>
 
 

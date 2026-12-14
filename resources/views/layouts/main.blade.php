@@ -113,18 +113,7 @@
     <link rel="stylesheet" type="text/css" href="{{ asset('theme/styles/index-main.css') }}">
     <link rel="stylesheet" type="text/css" href="{{ asset('theme/styles/jetseeker-design-system.css?v=20261023globalheader3') }}">
     <link rel="stylesheet" type="text/css" href="{{ asset('theme/styles/jetseeker-global-header.css?v=20261023globalheader') }}">
-    <script type="text/javascript">
-        (function(c, l, a, r, i, t, y) {
-            c[a] = c[a] || function() {
-                (c[a].q = c[a].q || []).push(arguments)
-            };
-            t = l.createElement(r);
-            t.async = 1;
-            t.src = "https://www.clarity.ms/tag/" + i;
-            y = l.getElementsByTagName(r)[0];
-            y.parentNode.insertBefore(t, y);
-        })(window, document, "clarity", "script", "e29av9oghi");
-    </script>
+    @include('partials.tracking-head')
 
     <!--  Clickcease.com tracking-->
     <script type='text/javascript'>
